@@ -6,17 +6,16 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 108 | 38 | 59 | 11 |
+| 109 | 38 | 60 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 7 days | 39 |
+| 1 days | 7 days | 40 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-12 | 4 |
 | 2026-07-13 | 3 |
 | 2026-07-14 | 4 |
 | 2026-07-15 | 9 |
@@ -30,6 +29,7 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
@@ -37,9 +37,9 @@ My accepted LeetCode solutions, organized by problem
 | --- | ---: | ---: |
 | Array | 66 | 61% |
 | Dynamic Programming | 24 | 22% |
+| String | 22 | 20% |
 | Binary Search | 21 | 19% |
-| String | 21 | 19% |
-| Two Pointers | 19 | 18% |
+| Two Pointers | 19 | 17% |
 | Stack | 17 | 16% |
 | Hash Table | 14 | 13% |
 | Math | 14 | 13% |
@@ -97,7 +97,7 @@ My accepted LeetCode solutions, organized by problem
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 17 |
-| [String](Topics/string/) | 21 |
+| [String](Topics/string/) | 22 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 19 |
