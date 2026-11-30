@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 110 | 37 | 61 | 12 |
+| 111 | 37 | 62 | 12 |
 
 ## Activity
 
@@ -29,19 +29,19 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 2 |
+| 2026-11-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 67 | 61% |
+| Array | 67 | 60% |
 | Dynamic Programming | 24 | 22% |
-| String | 22 | 20% |
+| String | 23 | 21% |
 | Binary Search | 21 | 19% |
 | Two Pointers | 20 | 18% |
 | Stack | 17 | 15% |
-| Hash Table | 14 | 13% |
+| Hash Table | 15 | 14% |
 | Math | 14 | 13% |
 | Linked List | 11 | 10% |
 | Monotonic Stack | 9 | 8% |
@@ -52,7 +52,7 @@ My accepted LeetCode solutions, organized by problem
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
 | [Array](Topics/array/) | 67 |
-| [Backtracking](Topics/backtracking/) | 1 |
+| [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
@@ -69,7 +69,7 @@ My accepted LeetCode solutions, organized by problem
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 14 |
+| [Hash Table](Topics/hash-table/) | 15 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 4 |
@@ -97,7 +97,7 @@ My accepted LeetCode solutions, organized by problem
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 17 |
-| [String](Topics/string/) | 24 |
+| [String](Topics/string/) | 25 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 20 |
