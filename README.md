@@ -6,18 +6,40 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 107 | 38 | 58 | 11 |
+| 108 | 38 | 59 | 11 |
 
+## Activity
+
+| Current Streak | Best Streak | Active Days |
+| ---: | ---: | ---: |
+| 0 days | 7 days | 39 |
+
+| Date | Problems |
+| --- | ---: |
+| 2026-07-12 | 4 |
+| 2026-07-13 | 3 |
+| 2026-07-14 | 4 |
+| 2026-07-15 | 9 |
+| 2026-07-17 | 7 |
+| 2026-07-19 | 2 |
+| 2026-07-25 | 1 |
+| 2026-08-29 | 4 |
+| 2026-09-17 | 1 |
+| 2026-10-01 | 34 |
+| 2026-10-08 | 1 |
+| 2026-11-06 | 2 |
+| 2026-11-09 | 1 |
+| 2026-11-23 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 65 | 61% |
+| Array | 66 | 61% |
 | Dynamic Programming | 24 | 22% |
-| String | 21 | 20% |
-| Binary Search | 20 | 19% |
-| Two Pointers | 18 | 17% |
+| Binary Search | 21 | 19% |
+| String | 21 | 19% |
+| Two Pointers | 19 | 18% |
 | Stack | 17 | 16% |
 | Hash Table | 14 | 13% |
 | Math | 14 | 13% |
@@ -29,10 +51,10 @@ My accepted LeetCode solutions, organized by problem
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
-| [Array](Topics/array/) | 65 |
+| [Array](Topics/array/) | 66 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
-| [Binary Search](Topics/binary-search/) | 20 |
+| [Binary Search](Topics/binary-search/) | 21 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
@@ -78,6 +100,6 @@ My accepted LeetCode solutions, organized by problem
 | [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 18 |
+| [Two Pointers](Topics/two-pointers/) | 19 |
 | [Z Algorithm](Topics/z-algorithm/) | 4 |
 <!---LeetHub Summary End-->
