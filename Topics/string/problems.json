@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T13:30:14.045Z",
+  "updatedAt": "2026-11-30T13:32:12.954Z",
   "problems": [
     {
       "frontendId": "3",
@@ -323,7 +323,7 @@
           "filename": "0402-remove-k-digits.java",
           "path": "0402-remove-k-digits/0402-remove-k-digits.java",
           "sha": "89893498364f7ecfe9dd1068ecda078c92d7196a",
-          "lastSyncedAt": "2026-11-30T05:17:16.858Z"
+          "lastSyncedAt": "2026-11-30T13:32:12.954Z"
         }
       ]
     },
