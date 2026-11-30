@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 111 | 39 | 60 | 12 |
+| 109 | 37 | 60 | 12 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 3 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 66 | 59% |
-| Dynamic Programming | 25 | 23% |
-| String | 24 | 22% |
+| Array | 66 | 61% |
+| Dynamic Programming | 24 | 22% |
+| String | 22 | 20% |
 | Binary Search | 21 | 19% |
 | Two Pointers | 19 | 17% |
-| Stack | 17 | 15% |
+| Stack | 17 | 16% |
 | Hash Table | 14 | 13% |
 | Math | 14 | 13% |
 | Linked List | 11 | 10% |
