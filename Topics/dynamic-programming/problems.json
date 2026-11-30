@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T14:28:43.628Z",
+  "updatedAt": "2026-11-30T14:28:51.847Z",
   "problems": [
     {
       "frontendId": "5",
@@ -83,7 +83,7 @@
           "filename": "0053-maximum-subarray.java",
           "path": "0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "a270f06e827030677eab9c8f6d67eebfbfb9d606",
-          "lastSyncedAt": "2026-11-30T13:21:28.805Z"
+          "lastSyncedAt": "2026-11-30T14:28:51.847Z"
         }
       ]
     },
