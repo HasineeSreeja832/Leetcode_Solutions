@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 111 | 37 | 62 | 12 |
+| 112 | 37 | 63 | 12 |
 
 ## Activity
 
@@ -29,21 +29,21 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 3 |
+| 2026-11-30 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 67 | 60% |
-| Dynamic Programming | 24 | 22% |
+| Dynamic Programming | 24 | 21% |
 | String | 23 | 21% |
 | Binary Search | 21 | 19% |
-| Two Pointers | 20 | 18% |
+| Two Pointers | 21 | 19% |
 | Stack | 17 | 15% |
-| Hash Table | 15 | 14% |
+| Hash Table | 15 | 13% |
 | Math | 14 | 13% |
-| Linked List | 11 | 10% |
+| Linked List | 12 | 11% |
 | Monotonic Stack | 9 | 8% |
 
 ## Topics
@@ -73,7 +73,7 @@ My accepted LeetCode solutions, organized by problem
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 4 |
-| [Linked List](Topics/linked-list/) | 11 |
+| [Linked List](Topics/linked-list/) | 12 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Manacher](Topics/manacher/) | 2 |
 | [Math](Topics/math/) | 14 |
@@ -100,6 +100,6 @@ My accepted LeetCode solutions, organized by problem
 | [String](Topics/string/) | 25 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 20 |
+| [Two Pointers](Topics/two-pointers/) | 21 |
 | [Z Algorithm](Topics/z-algorithm/) | 4 |
 <!---LeetHub Summary End-->
