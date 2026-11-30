@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T14:27:48.830Z",
+  "updatedAt": "2026-11-30T14:27:58.778Z",
   "problems": [
     {
       "frontendId": "3",
@@ -72,7 +72,7 @@
       "title": "String to Integer (atoi)",
       "slug": "string-to-integer-atoi",
       "problemName": "0008-string-to-integer-atoi",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
       "folderPath": "0008-string-to-integer-atoi/",
       "readmePath": "0008-string-to-integer-atoi/README.md",
@@ -83,7 +83,7 @@
           "filename": "0008-string-to-integer-atoi.java",
           "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.java",
           "sha": "c4646e5cda86ca0ce2090d943f89c4bbf07a7601",
-          "lastSyncedAt": "2026-11-30T13:30:14.045Z"
+          "lastSyncedAt": "2026-11-30T14:27:58.778Z"
         }
       ]
     },
