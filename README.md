@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 109 | 38 | 60 | 11 |
+| 110 | 38 | 60 | 12 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 1 |
+| 2026-11-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 66 | 61% |
+| Array | 66 | 60% |
 | Dynamic Programming | 24 | 22% |
-| String | 22 | 20% |
+| String | 23 | 21% |
 | Binary Search | 21 | 19% |
 | Two Pointers | 19 | 17% |
-| Stack | 17 | 16% |
+| Stack | 17 | 15% |
 | Hash Table | 14 | 13% |
 | Math | 14 | 13% |
 | Linked List | 11 | 10% |
@@ -97,7 +97,7 @@ My accepted LeetCode solutions, organized by problem
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 17 |
-| [String](Topics/string/) | 22 |
+| [String](Topics/string/) | 23 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 19 |
