@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T14:27:27.073Z",
+  "updatedAt": "2026-11-30T14:27:48.830Z",
   "problems": [
     {
       "frontendId": "3",
@@ -103,7 +103,7 @@
           "filename": "0010-regular-expression-matching.java",
           "path": "0010-regular-expression-matching/0010-regular-expression-matching.java",
           "sha": "7aaa695678826036ac501432441a5933b787edc6",
-          "lastSyncedAt": "2026-11-30T13:38:01.754Z"
+          "lastSyncedAt": "2026-11-30T14:27:48.830Z"
         }
       ]
     },
