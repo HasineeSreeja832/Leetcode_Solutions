@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 110 | 38 | 60 | 12 |
+| 111 | 39 | 60 | 12 |
 
 ## Activity
 
@@ -29,15 +29,15 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 2 |
+| 2026-11-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 66 | 60% |
-| Dynamic Programming | 24 | 22% |
-| String | 23 | 21% |
+| Array | 66 | 59% |
+| Dynamic Programming | 25 | 23% |
+| String | 24 | 22% |
 | Binary Search | 21 | 19% |
 | Two Pointers | 19 | 17% |
 | Stack | 17 | 15% |
@@ -64,7 +64,7 @@ My accepted LeetCode solutions, organized by problem
 | [Design](Topics/design/) | 6 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 24 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 6 |
@@ -88,7 +88,7 @@ My accepted LeetCode solutions, organized by problem
 | [Queue](Topics/queue/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
-| [Recursion](Topics/recursion/) | 6 |
+| [Recursion](Topics/recursion/) | 7 |
 | [Rolling Hash](Topics/rolling-hash/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
@@ -97,7 +97,7 @@ My accepted LeetCode solutions, organized by problem
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 17 |
-| [String](Topics/string/) | 23 |
+| [String](Topics/string/) | 24 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 19 |
