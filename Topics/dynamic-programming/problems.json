@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T13:22:54.063Z",
+  "updatedAt": "2026-11-30T13:23:22.170Z",
   "problems": [
     {
       "frontendId": "5",
@@ -443,7 +443,7 @@
           "filename": "1049-last-stone-weight-ii.java",
           "path": "1049-last-stone-weight-ii/1049-last-stone-weight-ii.java",
           "sha": "a6bedbbcf434c42a11fefcd25169060f349a4c81",
-          "lastSyncedAt": "2026-11-30T05:11:20.875Z"
+          "lastSyncedAt": "2026-11-30T13:23:22.170Z"
         }
       ]
     },
