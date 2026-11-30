@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-11-30T13:34:34.055Z",
+  "updatedAt": "2026-11-30T13:34:58.101Z",
   "problems": [
     {
       "frontendId": "225",
@@ -23,7 +23,7 @@
           "filename": "0225-implement-stack-using-queues.java",
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "01c0cdbdaad6068fb336caf99f86b765396e74c4",
-          "lastSyncedAt": "2026-11-30T05:18:30.389Z"
+          "lastSyncedAt": "2026-11-30T13:34:58.101Z"
         }
       ]
     },
