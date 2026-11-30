@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T13:37:53.527Z",
+  "updatedAt": "2026-11-30T13:38:01.754Z",
   "problems": [
     {
       "frontendId": "3",
@@ -84,6 +84,26 @@
           "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.java",
           "sha": "c4646e5cda86ca0ce2090d943f89c4bbf07a7601",
           "lastSyncedAt": "2026-11-30T13:30:14.045Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "10",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "problemName": "0010-regular-expression-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/",
+      "folderPath": "0010-regular-expression-matching/",
+      "readmePath": "0010-regular-expression-matching/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0010-regular-expression-matching.java",
+          "path": "0010-regular-expression-matching/0010-regular-expression-matching.java",
+          "sha": "7aaa695678826036ac501432441a5933b787edc6",
+          "lastSyncedAt": "2026-11-30T13:38:01.754Z"
         }
       ]
     },
