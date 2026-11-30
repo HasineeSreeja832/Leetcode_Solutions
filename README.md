@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 112 | 37 | 63 | 12 |
+| 113 | 37 | 64 | 12 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 4 |
+| 2026-11-30 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 67 | 60% |
-| Dynamic Programming | 24 | 21% |
-| String | 23 | 21% |
+| Array | 67 | 59% |
+| Dynamic Programming | 25 | 22% |
+| String | 24 | 21% |
 | Binary Search | 21 | 19% |
 | Two Pointers | 21 | 19% |
 | Stack | 17 | 15% |
 | Hash Table | 15 | 13% |
-| Math | 14 | 13% |
+| Math | 14 | 12% |
 | Linked List | 12 | 11% |
 | Monotonic Stack | 9 | 8% |
 
@@ -52,19 +52,19 @@ My accepted LeetCode solutions, organized by problem
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
 | [Array](Topics/array/) | 67 |
-| [Backtracking](Topics/backtracking/) | 2 |
+| [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 2 |
-| [Bracket Sequences](Topics/bracket-sequences/) | 4 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 5 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Design](Topics/design/) | 6 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 7 |
@@ -97,7 +97,7 @@ My accepted LeetCode solutions, organized by problem
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 17 |
-| [String](Topics/string/) | 25 |
+| [String](Topics/string/) | 26 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 21 |
