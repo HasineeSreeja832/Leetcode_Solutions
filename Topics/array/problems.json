@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:11:32.113Z",
+  "updatedAt": "2026-11-30T05:11:41.900Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1083,7 +1083,7 @@
           "filename": "1277-count-square-submatrices-with-all-ones.java",
           "path": "1277-count-square-submatrices-with-all-ones/1277-count-square-submatrices-with-all-ones.java",
           "sha": "5298fa309c5f4ac81d27b781e9401ee1db8cbcc7",
-          "lastSyncedAt": "2026-11-23T14:35:02.368Z"
+          "lastSyncedAt": "2026-11-30T05:11:41.900Z"
         }
       ]
     },
