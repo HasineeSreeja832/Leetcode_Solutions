@@ -5,7 +5,7 @@
     "name": "Knuth–Morris–Pratt Algorithm",
     "tagId": "122018"
   },
-  "updatedAt": "2026-11-30T05:13:42.435Z",
+  "updatedAt": "2026-11-30T13:25:51.014Z",
   "problems": [
     {
       "frontendId": "28",
@@ -63,7 +63,7 @@
           "filename": "0686-repeated-string-match.java",
           "path": "0686-repeated-string-match/0686-repeated-string-match.java",
           "sha": "0bb99a0768e8302da2c52e291d4fa83320ffd749",
-          "lastSyncedAt": "2026-11-30T05:12:51.724Z"
+          "lastSyncedAt": "2026-11-30T13:25:51.014Z"
         }
       ]
     },
