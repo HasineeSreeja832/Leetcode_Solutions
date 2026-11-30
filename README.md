@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 109 | 37 | 60 | 12 |
+| 110 | 37 | 61 | 12 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 1 |
+| 2026-11-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 66 | 61% |
+| Array | 67 | 61% |
 | Dynamic Programming | 24 | 22% |
 | String | 22 | 20% |
 | Binary Search | 21 | 19% |
-| Two Pointers | 19 | 17% |
-| Stack | 17 | 16% |
+| Two Pointers | 20 | 18% |
+| Stack | 17 | 15% |
 | Hash Table | 14 | 13% |
 | Math | 14 | 13% |
 | Linked List | 11 | 10% |
@@ -51,7 +51,7 @@ My accepted LeetCode solutions, organized by problem
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
-| [Array](Topics/array/) | 66 |
+| [Array](Topics/array/) | 67 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -67,7 +67,7 @@ My accepted LeetCode solutions, organized by problem
 | [Dynamic Programming](Topics/dynamic-programming/) | 25 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
-| [Greedy](Topics/greedy/) | 6 |
+| [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 2 |
 | [Hash Table](Topics/hash-table/) | 14 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
@@ -100,6 +100,6 @@ My accepted LeetCode solutions, organized by problem
 | [String](Topics/string/) | 24 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 19 |
+| [Two Pointers](Topics/two-pointers/) | 20 |
 | [Z Algorithm](Topics/z-algorithm/) | 4 |
 <!---LeetHub Summary End-->
