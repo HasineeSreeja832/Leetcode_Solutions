@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 114 | 37 | 64 | 13 |
+| 115 | 37 | 65 | 13 |
 
 ## Activity
 
@@ -29,21 +29,21 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-06 | 2 |
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
-| 2026-11-30 | 6 |
+| 2026-11-30 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 67 | 59% |
+| Array | 67 | 58% |
 | Dynamic Programming | 25 | 22% |
 | String | 24 | 21% |
 | Binary Search | 21 | 18% |
 | Two Pointers | 21 | 18% |
 | Stack | 17 | 15% |
 | Hash Table | 15 | 13% |
+| Linked List | 14 | 12% |
 | Math | 14 | 12% |
-| Linked List | 13 | 11% |
 | Monotonic Stack | 9 | 8% |
 
 ## Topics
@@ -73,7 +73,7 @@ My accepted LeetCode solutions, organized by problem
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 4 |
-| [Linked List](Topics/linked-list/) | 13 |
+| [Linked List](Topics/linked-list/) | 14 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Manacher](Topics/manacher/) | 2 |
 | [Math](Topics/math/) | 14 |
@@ -89,7 +89,7 @@ My accepted LeetCode solutions, organized by problem
 | [Queue](Topics/queue/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
-| [Recursion](Topics/recursion/) | 7 |
+| [Recursion](Topics/recursion/) | 8 |
 | [Rolling Hash](Topics/rolling-hash/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
