@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T13:38:04.855Z",
+  "updatedAt": "2026-11-30T13:38:11.959Z",
   "problems": [
     {
       "frontendId": "3",
@@ -163,7 +163,7 @@
           "filename": "0014-longest-common-prefix.java",
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.java",
           "sha": "74e5196b268c2b6e22c36d80f070805454b4acc5",
-          "lastSyncedAt": "2026-11-30T05:19:58.462Z"
+          "lastSyncedAt": "2026-11-30T13:38:11.959Z"
         }
       ]
     },
