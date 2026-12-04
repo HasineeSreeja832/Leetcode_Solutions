@@ -5,7 +5,7 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2026-11-30T17:23:43.437Z",
+  "updatedAt": "2026-12-04T13:17:35.918Z",
   "problems": [
     {
       "frontendId": "23",
@@ -23,7 +23,7 @@
           "filename": "0023-merge-k-sorted-lists.java",
           "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "b607657b2291cf6969c7aafa05bc641a11f7c271",
-          "lastSyncedAt": "2026-11-30T17:23:43.437Z"
+          "lastSyncedAt": "2026-12-04T13:17:35.918Z"
         }
       ]
     }
