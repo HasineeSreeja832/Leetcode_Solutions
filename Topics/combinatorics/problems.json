@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-11-30T13:24:43.038Z",
+  "updatedAt": "2026-12-04T13:23:15.524Z",
   "problems": [
     {
       "frontendId": "62",
@@ -23,7 +23,7 @@
           "filename": "0062-unique-paths.java",
           "path": "0062-unique-paths/0062-unique-paths.java",
           "sha": "a6c7cf0efffec38e0047ee77bb5794448c5ca90b",
-          "lastSyncedAt": "2026-11-30T13:24:43.038Z"
+          "lastSyncedAt": "2026-12-04T13:23:15.524Z"
         }
       ]
     }
