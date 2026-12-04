@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-04T13:21:16.777Z",
+  "updatedAt": "2026-12-04T13:33:24.088Z",
   "problems": [
     {
       "frontendId": "4",
@@ -423,7 +423,7 @@
           "filename": "1901-find-a-peak-element-ii.java",
           "path": "1901-find-a-peak-element-ii/1901-find-a-peak-element-ii.java",
           "sha": "b16e0ef5450bd100f73f09e5b96a10335edf3ad6",
-          "lastSyncedAt": "2026-11-30T13:39:11.979Z"
+          "lastSyncedAt": "2026-12-04T13:33:24.088Z"
         }
       ]
     }
