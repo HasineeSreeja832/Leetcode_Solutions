@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-04T13:37:15.934Z",
+  "updatedAt": "2026-12-04T13:41:05.045Z",
   "problems": [
     {
       "frontendId": "5",
@@ -163,7 +163,7 @@
           "filename": "0070-climbing-stairs.java",
           "path": "0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "3bd1aae97ad6c8631f061cc91f524b770f917eac",
-          "lastSyncedAt": "2026-11-30T13:45:09.140Z"
+          "lastSyncedAt": "2026-12-04T13:41:05.045Z"
         }
       ]
     },
