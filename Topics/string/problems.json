@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T13:19:12.495Z",
+  "updatedAt": "2026-12-04T13:19:23.916Z",
   "problems": [
     {
       "frontendId": "3",
@@ -83,7 +83,7 @@
           "filename": "0008-string-to-integer-atoi.java",
           "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.java",
           "sha": "c4646e5cda86ca0ce2090d943f89c4bbf07a7601",
-          "lastSyncedAt": "2026-11-30T14:27:58.778Z"
+          "lastSyncedAt": "2026-12-04T13:19:23.916Z"
         }
       ]
     },
