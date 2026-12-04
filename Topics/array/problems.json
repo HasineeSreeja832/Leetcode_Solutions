@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T13:22:51.493Z",
+  "updatedAt": "2026-12-04T13:23:01.863Z",
   "problems": [
     {
       "frontendId": "1",
@@ -503,7 +503,7 @@
           "filename": "0120-triangle.java",
           "path": "0120-triangle/0120-triangle.java",
           "sha": "cc1b7ed84a84a27b0c9478060147b6ff3889b605",
-          "lastSyncedAt": "2026-11-30T13:24:23.316Z"
+          "lastSyncedAt": "2026-12-04T13:23:01.863Z"
         }
       ]
     },
