@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T13:27:55.175Z",
+  "updatedAt": "2026-12-04T13:28:20.247Z",
   "problems": [
     {
       "frontendId": "1",
@@ -743,7 +743,7 @@
           "filename": "0239-sliding-window-maximum.java",
           "path": "0239-sliding-window-maximum/0239-sliding-window-maximum.java",
           "sha": "58ff2770dca5274c947ae21a611b78c40c21c210",
-          "lastSyncedAt": "2026-11-30T13:31:25.158Z"
+          "lastSyncedAt": "2026-12-04T13:28:20.247Z"
         }
       ]
     },
