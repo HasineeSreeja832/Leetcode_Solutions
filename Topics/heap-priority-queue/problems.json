@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-04T13:28:20.247Z",
+  "updatedAt": "2026-12-06T16:09:12.054Z",
   "problems": [
     {
       "frontendId": "23",
@@ -44,6 +44,26 @@
           "path": "0239-sliding-window-maximum/0239-sliding-window-maximum.java",
           "sha": "58ff2770dca5274c947ae21a611b78c40c21c210",
           "lastSyncedAt": "2026-12-04T13:28:20.247Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "ea030c6b88623051251723fff06c387e5a96eb8e",
+          "lastSyncedAt": "2026-12-06T16:09:12.054Z"
         }
       ]
     }
