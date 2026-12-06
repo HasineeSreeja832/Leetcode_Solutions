@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 120 | 38 | 68 | 14 |
+| 121 | 39 | 68 | 14 |
 
 ## Activity
 
@@ -29,49 +29,50 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-09 | 1 |
 | 2026-11-23 | 2 |
 | 2026-11-30 | 11 |
-| 2026-12-06 | 1 |
+| 2026-12-06 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 69 | 57% |
-| Dynamic Programming | 26 | 22% |
-| String | 26 | 22% |
+| Array | 70 | 58% |
+| Dynamic Programming | 26 | 21% |
+| String | 26 | 21% |
 | Two Pointers | 22 | 18% |
-| Binary Search | 21 | 18% |
+| Binary Search | 21 | 17% |
+| Hash Table | 17 | 14% |
 | Stack | 17 | 14% |
-| Hash Table | 16 | 13% |
-| Linked List | 15 | 13% |
+| Linked List | 15 | 12% |
 | Math | 14 | 12% |
-| Monotonic Stack | 9 | 8% |
+| Sorting | 10 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
-| [Array](Topics/array/) | 69 |
+| [Array](Topics/array/) | 70 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 5 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
-| [Counting](Topics/counting/) | 1 |
+| [Counting](Topics/counting/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Design](Topics/design/) | 6 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 26 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 4 |
@@ -99,7 +100,7 @@ My accepted LeetCode solutions, organized by problem
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sort](Topics/sort/) | 1 |
-| [Sorting](Topics/sorting/) | 9 |
+| [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 17 |
 | [String](Topics/string/) | 26 |
 | [String Matching](Topics/string-matching/) | 5 |
