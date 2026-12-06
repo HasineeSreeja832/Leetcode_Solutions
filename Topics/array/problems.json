@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T13:43:38.733Z",
+  "updatedAt": "2026-12-06T16:09:12.054Z",
   "problems": [
     {
       "frontendId": "1",
@@ -804,6 +804,26 @@
           "path": "0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
           "sha": "15f10701423bbf53f3375981184932b1510ab8e0",
           "lastSyncedAt": "2026-12-04T13:21:16.777Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "ea030c6b88623051251723fff06c387e5a96eb8e",
+          "lastSyncedAt": "2026-12-06T16:09:12.054Z"
         }
       ]
     },
