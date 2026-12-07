@@ -6,17 +6,16 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 121 | 39 | 68 | 14 |
+| 122 | 39 | 69 | 14 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 41 |
+| 2 days | 7 days | 42 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-14 | 4 |
 | 2026-07-15 | 9 |
 | 2026-07-17 | 7 |
 | 2026-07-19 | 2 |
@@ -30,28 +29,29 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-23 | 2 |
 | 2026-11-30 | 11 |
 | 2026-12-06 | 2 |
+| 2026-12-07 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 70 | 58% |
+| Array | 71 | 58% |
+| String | 27 | 22% |
 | Dynamic Programming | 26 | 21% |
-| String | 26 | 21% |
 | Two Pointers | 22 | 18% |
 | Binary Search | 21 | 17% |
-| Hash Table | 17 | 14% |
+| Hash Table | 18 | 15% |
 | Stack | 17 | 14% |
 | Linked List | 15 | 12% |
-| Math | 14 | 12% |
-| Sorting | 10 | 8% |
+| Math | 14 | 11% |
+| Sorting | 11 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
-| [Array](Topics/array/) | 70 |
+| [Array](Topics/array/) | 71 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -72,7 +72,7 @@ My accepted LeetCode solutions, organized by problem
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 17 |
+| [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 4 |
@@ -100,9 +100,9 @@ My accepted LeetCode solutions, organized by problem
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sort](Topics/sort/) | 1 |
-| [Sorting](Topics/sorting/) | 10 |
+| [Sorting](Topics/sorting/) | 11 |
 | [Stack](Topics/stack/) | 17 |
-| [String](Topics/string/) | 26 |
+| [String](Topics/string/) | 27 |
 | [String Matching](Topics/string-matching/) | 5 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
