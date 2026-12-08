@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 124 | 39 | 71 | 14 |
+| 125 | 39 | 72 | 14 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-30 | 11 |
 | 2026-12-06 | 2 |
 | 2026-12-07 | 1 |
-| 2026-12-08 | 2 |
+| 2026-12-08 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 72 | 58% |
+| Array | 73 | 58% |
+| Dynamic Programming | 27 | 22% |
 | String | 27 | 22% |
-| Dynamic Programming | 26 | 21% |
 | Two Pointers | 22 | 18% |
 | Binary Search | 21 | 17% |
-| Hash Table | 18 | 15% |
+| Hash Table | 18 | 14% |
 | Stack | 17 | 14% |
 | Linked List | 15 | 12% |
 | Math | 15 | 12% |
@@ -51,7 +51,7 @@ My accepted LeetCode solutions, organized by problem
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
-| [Array](Topics/array/) | 72 |
+| [Array](Topics/array/) | 73 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -67,10 +67,10 @@ My accepted LeetCode solutions, organized by problem
 | [Design](Topics/design/) | 6 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 27 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
-| [Greedy](Topics/greedy/) | 7 |
+| [Greedy](Topics/greedy/) | 8 |
 | [Hash Function](Topics/hash-function/) | 2 |
 | [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
