@@ -6,7 +6,7 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 125 | 39 | 72 | 14 |
+| 126 | 39 | 73 | 14 |
 
 ## Activity
 
@@ -29,29 +29,29 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-30 | 11 |
 | 2026-12-06 | 2 |
 | 2026-12-07 | 1 |
-| 2026-12-08 | 3 |
+| 2026-12-08 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 73 | 58% |
-| Dynamic Programming | 27 | 22% |
-| String | 27 | 22% |
-| Two Pointers | 22 | 18% |
+| Array | 74 | 59% |
+| Dynamic Programming | 27 | 21% |
+| String | 27 | 21% |
+| Two Pointers | 22 | 17% |
 | Binary Search | 21 | 17% |
 | Hash Table | 18 | 14% |
-| Stack | 17 | 14% |
+| Stack | 17 | 13% |
 | Linked List | 15 | 12% |
 | Math | 15 | 12% |
-| Sorting | 11 | 9% |
+| Sorting | 12 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
-| [Array](Topics/array/) | 73 |
+| [Array](Topics/array/) | 74 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -91,7 +91,7 @@ My accepted LeetCode solutions, organized by problem
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 1 |
-| [Quicksort](Topics/quicksort/) | 1 |
+| [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 9 |
 | [Rolling Hash](Topics/rolling-hash/) | 2 |
@@ -100,7 +100,7 @@ My accepted LeetCode solutions, organized by problem
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sort](Topics/sort/) | 1 |
-| [Sorting](Topics/sorting/) | 11 |
+| [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 17 |
 | [String](Topics/string/) | 27 |
 | [String Matching](Topics/string-matching/) | 5 |
