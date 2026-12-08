@@ -6,17 +6,16 @@ My accepted LeetCode solutions, organized by problem
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 122 | 39 | 69 | 14 |
+| 124 | 39 | 71 | 14 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 7 days | 42 |
+| 3 days | 7 days | 43 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-15 | 9 |
 | 2026-07-17 | 7 |
 | 2026-07-19 | 2 |
 | 2026-07-25 | 1 |
@@ -30,12 +29,13 @@ My accepted LeetCode solutions, organized by problem
 | 2026-11-30 | 11 |
 | 2026-12-06 | 2 |
 | 2026-12-07 | 1 |
+| 2026-12-08 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 71 | 58% |
+| Array | 72 | 58% |
 | String | 27 | 22% |
 | Dynamic Programming | 26 | 21% |
 | Two Pointers | 22 | 18% |
@@ -43,7 +43,7 @@ My accepted LeetCode solutions, organized by problem
 | Hash Table | 18 | 15% |
 | Stack | 17 | 14% |
 | Linked List | 15 | 12% |
-| Math | 14 | 11% |
+| Math | 15 | 12% |
 | Sorting | 11 | 9% |
 
 ## Topics
@@ -51,11 +51,11 @@ My accepted LeetCode solutions, organized by problem
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 3 |
-| [Array](Topics/array/) | 71 |
+| [Array](Topics/array/) | 72 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 21 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 5 |
@@ -79,8 +79,8 @@ My accepted LeetCode solutions, organized by problem
 | [Linked List](Topics/linked-list/) | 15 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Manacher](Topics/manacher/) | 2 |
-| [Math](Topics/math/) | 14 |
-| [Matrix](Topics/matrix/) | 8 |
+| [Math](Topics/math/) | 15 |
+| [Matrix](Topics/matrix/) | 9 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
@@ -97,7 +97,7 @@ My accepted LeetCode solutions, organized by problem
 | [Rolling Hash](Topics/rolling-hash/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 11 |
